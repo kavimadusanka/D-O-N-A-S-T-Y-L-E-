@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D O N A | Modern Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: #000000;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .hero {
+            padding: 199px 50px;
+            background: #181818;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 20px;
+            background: #ff9800;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+        .shop, #about, #contact {
+            padding: 50px 20px;
+        }
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .product {
+            margin: 20px;
+            text-align: center;
+        }
+        .product img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 200px; /* Adjust as needed */
+    height: 150px;
+    margin-right: 10px;
+}
+.hero {
+    padding: 150px 50px;
+    background: url('back.jpeg') no-repeat center center/cover;
+    color: #ffffff;
+    text-align: center;
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="logo">D O N A S T Y L E</h1>
+        <div class="logo-container">
+            <img src="logo.webp.jpg" alt="D O N A Logo" class="logo-img">
+            
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="home" class="hero">
+        <h1>D O N A</h1>
+        <p>Experience fashion in a whole new way.</p>
+        <a href="#shop" class="btn">Shop Now</a>
+    </section>
+    
+    <section id="shop" class="shop">
+        <h2>Our Collection</h2>
+        <div class="products">
+            <div class="product">
+                <img src="IMG_1627_8ee0d378-8116-4651-a11d-95fe88832051.webp" alt="Black Oversized T-Shirt">
+                <p>Black Oversized T-Shirt</p>
+            </div>
+            <div class="product">
+                <img src="NM004_Peach.webp" alt="Peach Oversized T-Shirt">
+                <p>Peach Oversized T-Shirt</p>
+            </div>
+            <div class="product">
+                <img src="oversised-t-shirt.webp" alt="White Oversized T-Shirt">
+                <p>White Oversized T-Shirt</p>
+            </div>
+            <div class="product">
+                <img src="2_4bd6eb90-854b-4356-a6b2-1a84881d0051_2048x2048.webp" alt="Linen Oversized T-Shirt">
+                <p>Linen Oversized T-Shirt</p>
+            </div>
+        </div>
+        <div class="products">
+            <div class="product">
+                <img src="skirt.webp" alt="Skirt">
+                <p>Skirt</p>
+            </div>
+            <div class="products">
+                <div class="product">
+                    <img src="top.webp" alt="croptops">
+                    <p>Crop tops</p>
+                </div>
+                <div class="products">
+                    <div class="product">
+                        <img src="hoddi.webp" alt="Skirt">
+                        <p>Hoodies and Jackets</p>
+                    </div>
+                    <div class="products">
+                        <div class="product">
+                            <img src="jeggins.webp" alt="Skirt">
+                            <p>Bell Bottom Jeggings</p>
+                        </div>
+        </div>
+    </section>
+    
+    <section id="about">
+        <h2>About D O N A</h2>
+        <p>Welcome to D O N A
+            <br>Discover the perfect blend of style, comfort, and quality with our exclusive clothing line.
+            <br>At D O N A, we believe that fashion is not just about what you wear, but how it makes you feel. 
+            <br>Explore our carefully curated collections designed to elevate your wardrobe and express your unique personality.
+            <br>Join us on a journey of self-expression and confidence!
+        </p>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: support@dona.com</p>
+    </section>
+    
+    <script>
+        gsap.from(".hero h2", { opacity: 0, y: -50, duration: 1 });
+        gsap.from(".hero p", { opacity: 0, y: 50, duration: 1, delay: 0.5 });
+        gsap.from(".btn", { opacity: 0, scale: 0.5, duration: 1, delay: 1 });
+    </script>
+</body>
+</html>
